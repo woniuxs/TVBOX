@@ -143,6 +143,118 @@
     {
       "url": "http://szyyds.cn/tv/x.json",
       "name": "💎蜗牛┃小马线路"
+    },
+    {
+      "name": "个人单仓",
+      "url": "https://movie.66608880.xyz/tvbox/config.json"
+    },
+    {
+      "name": "初忆",
+      "url": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/api.json?ref=master"
+    },
+    {
+      "name": "摸鱼",
+      "url": "http://www.y456y.com"
+    },
+    {
+      "name": "摸鱼备用",
+      "url": "http://fish.y456y.com"
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://www.饭太硬.cc/tv"
+    },
+    {
+      "name": "牛二",
+      "url": "https://9280.kstore.vip/aiwex.json"
+    },
+    {
+      "name": "easy",
+      "url": "https://15318.kstore.space/easy.jpg"
+    },
+    {
+      "name": "小白4k",
+      "url": "https://cnb.cool/xbvip666/vip/-/git/raw/main/xiaobaivip4k.json"
+    },
+    {
+      "name": "嗷呜",
+      "url": "https://9763.kstore.vip/aowu.json"
+    },
+    {
+      "name": "肥猫",
+      "url": "https://0.wudaozhe.net/tvbox/肥猫.json"
+    },
+    {
+      "name": "夏夏",
+      "url": "https://11405.kstore.space/xiaye/qk4k.json"
+    },
+    {
+      "name": "健康家用",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
+    },
+    {
+      "name": "小马",
+      "url": "https://szyyds.cn/tv/x.json"
+    },
+    {
+      "name": "Y猫源",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js.md5"
+    },
+    {
+      "name": "菜妮丝",
+      "url": "https://tv.菜妮丝.top"
+    },
+    {
+      "name": "小虎斑",
+      "url": "http://hb.小虎斑.site:25252/仅供测试"
+    },
+    {
+      "name": "无意",
+      "url": "https://yc.wya6.cn/wykj.php"
+    },
+    {
+      "name": "南风",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"
+    },
+    {
+      "name": "香雅情",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
+    },
+    {
+      "name": "拾光",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json"
+    },
+    {
+      "name": "盒子迷",
+      "url": "https://盒子迷.top/禁止贩卖"
+    },
+    {
+      "name": "潇洒",
+      "url": "https://9877.kstore.space/sun.json"
+    },
+    {
+      "name": "天神",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/%E5%A4%A9%E7%A5%9EIY.json"
+    },
+    {
+      "name": "初忆猫源",
+      "url": "https://cy-cat.pages.dev/index.js.md5"
+    },
+    {
+      "name": "潇洒猫源",
+      "url": "https://xiaosage.361123.xyz/index.js.md5"
+    },
+    {
+      "name": "牛二猫源",
+      "url": "https://9280.kstore.vip/cat/index.js.md5"
+    },
+    {
+      "name": "牛二猫源备用",
+      "url": "http://wexfnw:wexfnw@cat.999888123.xyz/index.js.md5"
+    },
+    {
+      "name": "豆儿猫源",
+      "url": "https://woleigedouer:woleigedouer@catpaw.douer.me/index.js.md5"
     }
   ]
 }
